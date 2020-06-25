@@ -1,0 +1,185 @@
+Please be aware that the data repository and interface are undergoing continuous improvements and new data ingestion. Therefore the examples hereby provided may at times provide outdated information, counts or figures. 
+We apologize in advance for such misalignments, which in any case should not compromise the clarity of the explanation.
+
+### Example 1 - disease field content from multiple sources
+Let us suppose we are interested in data regarding prostate adenocarcinoma disorder.
+In particular we need data aligned to reference genome GRCh38.
+
+If we perform the following query:
+
+`disease: ['prostate adenocarcinoma'], assembly: ['grch38']` in `Original` mode
+
+we retrieve 2 items from CISTROME, 41 items from ENCODE, and 4778 items from TCGA as it can be observed in the "SOURCE COUNT" tab. 
+
+<p align="center">
+<img src="images/prostate_adenocarcinoma.png" width="450">
+</p>
+
+The "DATASET COUNT" tab, instead shows that the items are stored in 1 dataset from CISTROME (containing 2 samples/items), two different datasets from ENCODE (containing 4 and 37 samples/items, respectively), and 7 different datasets from TCGA.
+
+<p align="center">
+<img src="images/prostate_adenocarcinoma_ds.png" width="600">
+</p>
+
+Items can be easily browsed from the "RESULT ITEMS" tab. 
+
+### Example 2 - towards big data
+Let us suppose we are interested in analyzing copy number variation and RNA binding protein data, in the specific context of adrenal gland tissue.
+
+The query to be performed is:
+
+`tissue: ['adrenal gland'], feature: ['copy number variation', 'rna binding protein']` in `Original` mode.
+
+The result includes 8 items from ENCODE and a big number of items (1438) from TCGA (which includes both hg19 and GRCh38 assembly datasets).
+
+### Example 3 - synonym enriched search
+Let us suppose we are interested in retrieving data from a ChIP-seq experiment performed on the cell line GM12878; data should be aligned to reference genome hg19 and the processed data format should be broadpeak.
+
+If we perform the following query:
+
+`cell: ['gm12878'], assembly: ['hg19'], file_format: ['broadpeak'], technique: ['chip-seq']` in `Synonym` mode
+
+we retrieve 6 items from ENCODE and 11 items from Roadmap Epigenomics.
+
+<p align="center">
+<img src="images/gm12878.png" width="500">
+</p>
+
+In particular, 6 are stored in the dataset HG19_ENCODE_BROAD_2019_01, and 11 are stored in the dataset HG19_ROADMAP_EPIGENOMICS_BROAD, as it can be observed in the "DATASET COUNT" tab. 
+
+<p align="center">
+<img src="images/gm12878_ds.png" width="550">
+</p>
+
+Items can be easily browsed from the "RESULT ITEMS" tab. 
+
+Note that equivalent results are achieved if we select 
+* `cell: ['gm12878']` with the `Synonym` option
+* `cell: ['gm12878', 'gm12878 lymphoblastoid cells']` with the `Original` option.
+
+Indeed, "gm12878" and "gm12878 lymphoblastoid cells" are stored as synonyms in our knowledge base; therefore, it is sufficient to specify one of the two to retrieve items related to both.
+
+
+### Example 4 - ontology enriched search
+Let us suppose we are interested in retrieving data from intestine tissue (or parts of it); data should be aligned to reference genome hg19 and the processed data format should be broadpeak.
+
+If we perform the following query:
+
+`tissue: ['intestine'], assembly: ['hg19'], file_format: ['broadpeak']` in `Expanded` mode, 
+we retrieve 3 items from ENCODE and 71 items from Roadmap Epigenomics.
+
+Items can be easily browsed from the "RESULT ITEMS" tab. From the Tissue column it can be observed that we retrieved items originally annotated with the following related values: 'GI COLON', 'GI DUODENUM', 'GI INTESTINE', 'GI RECTUM', and 'Peyer's patch'.
+This example shows the benefit of using the `Expanded` mode to retrieve items that are connected to the searched term through synonyms, alternative syntax, and hyponyms.
+
+### Example 5 - experimental and annotation data
+Let us suppose we are interested in both exon quantification data and annotations about exons.
+
+By performing the query: 
+
+`content_type: ['exon', 'exon quantifications']` in `Original` mode
+
+the obtained results are 168 items from ENCODE, 5 items from GENCODE, 2 items from REFSEQ, and 1 item from Roadmap Epigenomics.
+
+<p align="center">
+<img src="images/exon.png" width="450">
+</p>
+
+### Example 6 - combined replicas
+Let us suppose we are interested in finding GRCh38 assembly items:
+* from Liver tissue
+* of ChIP-seq targeting RAD21 transcription factor
+* that contain "peaks and background as input for IDR"
+
+In particular we would like to select only those that derive from two different biological replicates.  
+
+With the query: `assembly: ['grch38'], tissue: ['liver'], technique: ['chip-seq'], target: ['rad21'], content_type: ['peaks and background as input for idr'], biological_replicate_count: ['2']` in `Original` mode,
+we obtain 3 items.
+
+<p align="center">
+<img src="images/example5.png" width="750">
+</p>
+
+These are "combined" items, i.e., generated by the combination of multiple biological replicas.
+In this picture we selected and ordered attributes in order to show that, as an example, the second item (ID: ENCFF429VMY) is interestingly derived from two biological replicates that belong to different donors (the first: female, 2190 days = 6 years old, ID: ENCDO059AAA; the second: male, 11680 days = 32 years old, ID: ENCDO060AAA).
+
+### Example 7 - using the value-search
+
+We are interested in ENCODE narrow peak ChIP-seq items of high quality (i.e., IDR peaks),
+from the K562 chronic myelogenous leukemia cell line.
+
+From the Data search module we select the query
+
+`source: ['encode'], file_format: ['narrowpeak'], cell: ['k562'], technique: ['chip-seq']` in `Original` mode
+
+This first selection finds 4793 items as a result.
+
+We are not sure if the 'IDR' peaks information is available in this structured data part, 
+so we try and find it in the Key-value search module.
+We perform a search using the 'Value' option, in non-exact mode, and type in 'IDR%peaks'
+in order to find all metadata which contain these two words regardless of their distance in the string.
+
+The result of the search follows:
+![example_6_kv](images/example_6_kv.png "example_6_kv")
+
+We do not report the result in the Original key-value pairs table, since it is not of interest for this case 
+(as, in that section, all matches are found in long file paths describing the submitted file name).
+We instead select, in the Genomic Conceptual Model table, the value "optimal idr thresholded peaks", which can be also found in the Content Type drop-down menu in the [Data search](Data-search) part.
+Once we apply this further filter, we observe the selected query: 
+`value: 'idr%peaks', exact: false, gcm: {"content_type":["optimal idr thresholded peaks"]}, pairs: {}`,
+that has narrowed down the result set to 933 items.
+
+### Example 8 - combining different data types
+We would like to extract items of tumor patients affected by breast invasive carcinoma, 40 years old or younger. 
+We would like to combine data of gene expression, methylation levels and mutations for the same patients.
+In order for us to be able to analyze data together, it should be all in the same assembly, so let us select for example'GRCh38'.
+
+To this extent we can perform the selection:
+`disease: ['breast invasive carcinoma'], assembly: ['grch38'], data_type: ['gene expression quantification', 'methylation beta value', 'masked somatic mutation'], is_healthy: ['false'], age: {min_age: 9490, max_age: 14600, null: false}`
+
+
+This results in 216 items, divided in three datasets as indicated in the DATASET COUNT tab.
+
+![example_7_dataset](images/example_7_dataset.png "example_7_dataset")
+
+In the RESULT ITEMS tab the user can sort fields and put the Donor ID column in the first positions. 
+This can be used to sort the results based on the patient identification string.
+The user may then download these results using the <img src="images/DOWNLOAD_TABLE_button.png" width="100"> button
+in the RESULT ITEMS tab. 
+
+Alternatively, the dataset can be analyzed using an analysis tool such as GMQL. 
+By clicking on <img src="images/GMQL_button.png" width="70"> the user can retrieve the selection query
+ready to be pasted in [GMQL interface](http://gmql.eu) where results can be aggregated by patient using operations
+such as JOIN or GROUP BY. For more details please refer to the GMQL system [documentation](http://www.bioinformatics.deib.polimi.it/genomic_computing/GMQLsystem/documentation.html).
+
+
+### Example 9 - using source specific metadata 
+We are interested in DNase-seq hotspot broad open chromatin regions with a false discovery rate (fdr) threshold
+of at least 0.01 from Roadmap Epigenomics in normal H1 embryonic stem cells.
+
+First, we are able to select from the Data search part:
+`source: ['roadmap epigenomics'], technique: ['dnase-seq'], cell: ['h1 cells']`
+obtaining a result set of 5 items.
+
+Meaning to further filter the set, we perform other selections with the Key-value search module.
+We show such filters in the following image:
+
+![example_8_kv](images/example_8_kv.png "example_8_kv")
+
+Selecting the 'hotspot' pipeline, the 'open chromatin' feature, and the manually_curated__region_type = broad, reduces the set to 2 items.
+Then, we use the Key-search to find metadata that contain the 'fdr' word and chose to apply the manually_curated__fdr_threshold = 0.01 filter,
+which reduces our results to only one item.
+Notice that, if the user chooses the 'Replicated' visualization option in the RESULT ITEMS tab, 21 rows are visualized each containing the details of one of the biological replicates included in the retrieved item.
+
+We download the query to save this search for future use:
+
+    {
+        "gcm":{"source":["roadmap epigenomics"],"technique":["dnase-seq"],"cell":["h1 cells"]},
+        "type":"original",    
+        "kv":{    
+            "hotspot_0":{"type_query":"value","exact":true,"query":{"gcm":{"pipeline":["hotspot"]},"pairs":{}}},
+            "open%20chromatin_1":{"type_query":"value","exact":false,"query":{"gcm":{"feature":["open chromatin"]},"pairs":{}}},
+            "broad_2":{"type_query":"value","exact":false,"query":{"gcm":{},"pairs":{"manually_curated__region_type":["broad"]}}},
+            "fdr_3":{"type_query":"key","exact":false,"query":{"gcm":{},"pairs":{"manually_curated__fdr_threshold":["0.01"]}}}            
+        }
+    }
+    
