@@ -40,7 +40,7 @@ To support SARS-CoV2 vaccine design efforts, it is useful to track antigenic div
 In Gudbjartsson et al. (https://www.nejm.org/doi/full/10.1056/NEJMoa2006100), specific sequence variants are used to define clades/haplogroups (e.g., the  “A group” is characterized by the 20,229 and 13,064 nucleotides, originally C mutated to T, by the 18,483 nucleotide T mutated to C, and by the 8,017, from A to G). VCM supports all the information required to replicate the definition of SARS-CoV2 clades proposed in the study.
 
 
-
+### ADDITIONAL INFORMATION
 
 Search results can be exploited using the procedures described in the [Use results](Use-results) page.
 
