@@ -1,35 +1,12 @@
-What if the search possibilities enabled by the [Data Search](Data-search) section are not enough?
-
-The **Key-value search** section, just below the Data search section, allows searching data without 
-having previous knowledge of the attribute names and data content (i.e., of the [Genomic Conceptual Model (GCM)](http://www.bioinformatics.deib.polimi.it/geco/publications/conceptual_modelling.pdf), which stands behind the integration effort). This is an additional tool for the user who wants to explore the original data in its entirety.
-Alternatively, the **Key-value search** section can be employed to further refine an already active [Data search](Data-search).
+The **Variant search** section, just below the Data search section, allows searching sequencing based on the variants they have with respect to the reference nucleotide sequence, the impacts of such variants, and the amino acid changes with respect to reference protein sequences.
   
 ![key_value_search](images/key_value_search.png "key_value_search")
   
 As a first choice, the user should select between:
-* **Key**-based search: free text search over all attributes names (i.e., keys), including original metadata and GCM field names;
-* **Value**-based search: free text search over all attribute values, including original metadata and GCM field values.
+* **Nucleotide Variant**-based search: XXX
+* **Amino Acid Variant**-based search: YYY
 
-In the Search text field the user can input the string to be searched among all original metadata.
-
-In both Key and Value scenarios, the search can be performed choosing among two modes:
-* **Exact** match: allows to search strings (keys or values) that _start and end_ as the input string;
-* **Non-exact** match (default): allows to search strings (keys or values) that _contain_ the input string.
-
-In both cases the search is case insensitive.
-Note that also spaces, punctuation and underscores are considered, both as first and last characters 
-(for example '\_', a common character used as separator of words in keys, and '\_\_', used as separator of groups in keys).
-In both modes, we allow the use of a special character: **%**.
-When used, this character has the meaning of "a string of any length and any character". 
-For example, if we search 
-`tissue%type` with _non-exact match_ mode, we can retrieve these matching keys:
-
-<p align="center">
-<img src="images/modulo_search.png" width="400">
-</p>
-
-Note that the user may intend to search exactly the symbol '%', for example contained in URLs or percentage 
-levels specifications (e.g., 90-99%). In such case, the symbol needs to be escaped with a backslash, i.e., \\%.
+In both scenarios, the user is provided with a series of drop-down menus to refine her search.
 
 #### Key-search results
 This specific search works by matching an input against all the original attribute names (i.e., keys) available in our system.
