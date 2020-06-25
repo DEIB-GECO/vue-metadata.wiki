@@ -12,8 +12,8 @@ We are driven by the Viral Conceptual Model (VCM) [**ViruSurf**](https://www.bio
 ### BACKGROUND
 We have previously proposed another conceptual model focused on human genomics ([ER Conference 2017](https://doi.org/10.1007/978-3-319-69904-2_26)). We next developed and implemented a pipeline for genomic data integration ([IEEE-ACM TCBB 2020](https://ieeexplore.ieee.org/document/9104916)) and built a database for genomic sequences, searchable through the [GenoSurf Web Interface](http://gmql.eu/genosurf/) ([Database 2019](https://doi.org/10.1093/database/baz132)). Thanks to such previous knowledge in human genomics, we have been able to rapidly design VCM and then to deploy ViruSurf. 
 
-###
-DATA Currently, ViruSurf includes sequences of five important virus species (in addition to SARS-CoV1, also SARS-CoV2, Ebola, MERS and Dengue), that have been selected as they represent immediate threats to mankind; the pipeline is completed and virus species will be progressively added next. All these data are made available publicly by various resources, from which they can be downloaded and re-distributed. For what concerns SARS-CoV2 sequences, special arrangements have been agreed with GISAIDs, resulting in a GISAID-enabled version of ViruSurf. We also started a discussion with COG-UK in order to include their sequences.
+### DATA 
+Currently, ViruSurf includes sequences of five important virus species (in addition to SARS-CoV1, also SARS-CoV2, Ebola, MERS and Dengue), that have been selected as they represent immediate threats to mankind; the pipeline is completed and virus species will be progressively added next. All these data are made available publicly by various resources, from which they can be downloaded and re-distributed. For what concerns SARS-CoV2 sequences, special arrangements have been agreed with GISAIDs, resulting in a GISAID-enabled version of ViruSurf. We also started a discussion with COG-UK in order to include their sequences.
 
 ### INTERFACE
 The search server interface is composed by modules, described in the following picture:
@@ -24,10 +24,10 @@ The interface is composed of 4 sections:
 1. [Top menu bar](Top-menu-bar): a menu bar to navigate the different services and their documentation;  
 1. [Query utilities](Query-utilities): intuitive query utilities; 
 1. [Data search](Data-search): the search interface over the core database attributes regarding Sequence, Virus, HostSample, SequencingProject and ExperimentType; 
-1. [Key-value search](Key-value-search): the search interface over AminoacidVariant or NucleotideVariant information (and their impact);
+1. [Variant search](Variant-search): the search interface over AminoacidVariant or NucleotideVariant information (and their impact);
 1. [Results visualization](Results-visualization): a result visualization section, showing the resulting sequences.
 
-The interface enables an interplay between search performed with [Data search](Data-search) and [Key-value search](Key-value-search) parts, thereby allowing to build complex queries given as the logical conjunction of a sequence of filters set in [Data search](Data-search) and choice boxes defined in [Key-value search](Key-value-search); the conjunction is of arbitrary length. Results are updated at each step to reflect the additional search conditions, and the counts are dynamically displayed to help users in assessing if query results match their intents.
+The interface enables an interplay between search performed with [Data search](Data-search) and [Variant search](Variant-search) parts, thereby allowing to build complex queries given as the logical conjunction of a sequence of filters set in [Data search](Data-search) and choice boxes defined in [Variant search](Variant-search); the conjunction is of arbitrary length. Results are updated at each step to reflect the additional search conditions, and the counts are dynamically displayed to help users in assessing if query results match their intents.
 
 ### EXAMPLE OF DATA BROWSING
 Sequence  “NC_045512” points to the RefSeq complete sequence “Wuhan-Hu-1”, curated by “NCBI”; it is referenced in six different SequencingProjects, retrieved using “Illumina” SequencingTecnology and “Megahit v. V1.1.3” AssemblyMethod; it has 56 corresponding region Annotations including 11 genes (ORF1ab, S, ORF3a, E, M ORF6, ORF7a, ORF7b, ORF8, N, ORF10); it was collected in China from a “Homo Sapiens” HostSample in December 2019. Interestingly, this sequence end with a 3' UTR (untranslated region) that contains a basepair exception - Alignment to the Rfam model implies coordinates 29740:29758 form a noncanonical C:T basepair, but the homologous positions form a highly conserved C:G basepair in other viruses, including SARS (NC\_004718.3).
