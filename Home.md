@@ -16,11 +16,10 @@ Currently, ViruSurf includes sequences of five important virus species (in addit
 ### INTERFACE
 The search server interface is composed by modules, described in the following picture:
 
-![screencapture_frames](images/screencapture_frames.png "screencapture_frames")
+![screencapture_frames](images/screencapture_frames.pdf "screencapture_frames")
 
 The interface is composed of 4 sections: 
-1. [Top menu bar](Top-menu-bar): a menu bar to navigate the different services and their documentation;  
-1. [Query utilities](Query-utilities): intuitive query utilities; 
+1. [Top bar](Top-bar): a menu bar to navigate the different services and their documentation and intuitive query utilities; 
 1. [Data search](Data-search): the search interface over the core database attributes regarding Sequence, Virus, HostSample, SequencingProject and ExperimentType; 
 1. [Variant search](Variant-search): the search interface over AminoacidVariant or NucleotideVariant information (and their impact);
 1. [Results visualization](Results-visualization): a result visualization section, showing the resulting sequences.
