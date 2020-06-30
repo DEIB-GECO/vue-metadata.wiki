@@ -68,7 +68,9 @@ Some fields are not available by default, but are selectable through the <img sr
 Note that the fields can be used to order the rows of the table. 
 This can be enforced by clicking on the desired column name where an arrow, indicating the ascending (up) 
 or descending (down) order appears by hovering. For example the ascending order by Source ID 
-corresponds to <img src="images/ascending_order.png" width="100">.
+corresponds to the following
+
+![ascending_order](images/ascending_order.png "ascending_order")
 
 We show an excerpt of the first lines 
 ![results_replicate_counts](images/results_replicate_counts.png "results_replicate_counts")
