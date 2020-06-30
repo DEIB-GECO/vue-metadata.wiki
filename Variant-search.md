@@ -15,11 +15,11 @@ In both scenarios, the user is provided with a series of drop-down menus to refi
 
 #### Amino Acid Variant-search
 
-![aminoacid-query](images/aminoacid-query.png "aminoacid-query")
+![aminoacid-query](images/aminoacid_query.png "aminoacid-query")
  
 #### Nucleotide Variant-search
 
-![nucleotide-query](images/nucleotide-query.png "nucleotide-query")
+![nucleotide-query](images/nucleotide_query.png "nucleotide-query")
 
 
 #### Query composition
@@ -36,7 +36,7 @@ button is clicked, all other search options are disabled (specifically the upper
 [Metadata search](Metadata-search) part). This is necessary to prevent inconsistencies in the shown results.
 
 Once the choice is accepted, it is registered as a **Nucleotide/Aminoacid query** panel, that memorizes the information of the search (explain an exampleXXXXXX)
-A previously applied search can later be dismissed by pressing the <img src="images/delete_kv.png" width="60"> button.
+A previously applied search can later be dismissed by pressing the <img src="images/REMOVE_CONDITION_button.png" width="60"> button.
 
 Alternatively, a user can add multiple search sessions (of the same kind, either amino acid or nucleotide) before pressing <img src="images/APPLY_button.png" width="60">. 
 To add another search query it is necessary to press the 'ADD NEW CONDITION' button, which registers the 
@@ -49,7 +49,7 @@ Note that, when APPLY is pressed, in one **Nucleotide/Aminoacid query** panel) m
 are intended as _alternative_.
 
 Once the result is saved (as described in the '**Aminoacid query**' or '**Nucleotide query**'), the user can open a new
-search session by pressing again 'ADD CONDITION ON AMINO ACIDS' or 'ADD CONDITION ON NUCLEOTIDES'.
+search session by pressing again  <img src="images/ADD_COND_AA_button.png" width="120"> or  <img src="images/ADD_COND_NUC_button.png" width="120">.
 At this point,  variants selected in different search sessions, are intended as _coexisting_ conditions in the resulting item set.
 Note that amino acid variant searches and nucleotide variant searches can only be combined in different search sessions.
 

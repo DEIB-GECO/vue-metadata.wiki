@@ -16,7 +16,7 @@ Currently, ViruSurf includes sequences of five important virus species (in addit
 ### How does the interface work?
 The search server interface is composed by modules, described in the following picture:
 
-![screencapture_frames](images/screencapture_frames.pdf "screencapture_frames")
+![screencapture_frames](images/screencapture_frames.png "screencapture_frames")
 
 The interface is composed of 4 sections: 
 1. [Top bar](Top-bar): a menu bar to navigate the different services and their documentation and intuitive query utilities; 
