@@ -1,7 +1,7 @@
-Every choice in the [Data search](Data-search) and the [Variant search](Variant-search) sections
+Every choice in the [Metadata search](Metadata-search) and the [Variant search](Variant-search) sections
 impacts the visualization of the results at the bottom of the page.
 
-In the [Data search](Data-search) section, to trigger changes in the submitted query, it is sufficient to change values in the drop-down menus.
+In the [Metadata search](Metadata-search) section, to trigger changes in the submitted query, it is sufficient to change values in the drop-down menus.
 In other words, the results table is updated whenever the user either adds or removes a value by clicking on a 
 drop-down menu element or types/deletes text directly in the text field).
 
@@ -70,3 +70,5 @@ Note that the fields can be used to order the rows of the table. This can be enf
 
 We show an excerpt of the first lines 
 ![results_replicate_counts](images/results_replicate_counts.png "results_replicate_counts")
+
+The <img src="images/DOWNLOAD_TABLE_button.png" width="100"> button can be used to download in .csv format the entire results table corresponding to the performed query.

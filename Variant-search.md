@@ -1,51 +1,73 @@
-The **Variant search** section, just below the Data search section, allows searching sequencing based on the variants they have with respect to the reference nucleotide sequence, the impacts of such variants, and the amino acid changes with respect to reference protein sequences.
+The **Variant search** section, just below the [Metadata search](Metadata-search) section, allows searching sequences based on the variants 
+they have with respect to the reference nucleotide sequence,
+the impacts of such variants (as an annotation obtained from [SnpEff](http://snpeff.sourceforge.net/SnpEff_manual.html)),
+and the amino acid changes with respect to reference protein sequences.
   
-![key_value_search](images/key_value_search.png "key_value_search")
+
   
 As a first choice, the user should select between:
-* **Nucleotide Variant**-based search: XXX
-* **Amino Acid Variant**-based search: YYY
+* **Add condition on amino acids**
+* **Add condition on nucleotides**
+
+![variant-search](images/variant-search.png "variant-search")
 
 In both scenarios, the user is provided with a series of drop-down menus to refine her search.
 
-#### Amino Acid Variant-search results
+#### Amino Acid Variant-search
 
-XXX
+![aminoacid-query](images/aminoacid-query.png "aminoacid-query")
  
-#### Nucleotide Variant-search results
+#### Nucleotide Variant-search
 
-YYY
+![nucleotide-query](images/nucleotide-query.png "nucleotide-query")
 
-#### Saving the query
-
-To make the choice finally effective, the user must press <img src="images/APPLY_button.png" width="60">.
-In case the choice needs to be reset, the user can press <img src="images/CANCEL_button.png" width="60">.
-Note that, when a key value search is running with a specific string, until either the 
-<img src="images/APPLY_button.png" width="60"> or the <img src="images/CANCEL_button.png" width="60"> 
-button is clicked, all other search options are disabled (specifically the upper Data search part and the 
-Key-value search bar). This is necessary to prevent inconsistencies in the shown results.
-
-Once the choice is accepted, it is registered as a **Selected query** panel.
-As an example, we show the one corresponding to the first key-search described in this page.
-
-![selected_query_kv](images/selected_query_kv.png "selected_query_kv")
-
-It memorizes the information of the search (explain an exampleXXXXXX)
-A previously applied search can later be dismissed by pressing the <img src="images/delete_kv.png" width="60"> button.
 
 #### Query composition
 
-This part of the interface allows to choose multiple attributes and variants (of multiple kind) at a time. 
-Note that, at each single search session (i.e., one **Selected query** panel), multiple selected variants are intended as _alternative_.
-Instead, variants selected in different search sessions, are intended as _coexisting_ conditions in the resulting item set.
+When the user selects a 'ADD CONDITION ON AMINO ACIDS' or 'ADD CONDITION ON NUCLEOTIDES' a dedicated mask is opened, 
+with a series of dropdown menus for filters selection.
 
-![selected_query_kv_multiple](images/selected_query_kv_multiple.png "selected_query_kv_multiple")
+Each search session can be submitted by pressing <img src="images/APPLY_button.png" width="60">.
+In case the choice needs to be reset, the user can press <img src="images/CANCEL_button.png" width="60">.
+
+Note that, when a key value search is running with a specific string, until either the 
+<img src="images/APPLY_button.png" width="60"> or the <img src="images/CANCEL_button.png" width="60"> 
+button is clicked, all other search options are disabled (specifically the upper 
+[Metadata search](Metadata-search) part). This is necessary to prevent inconsistencies in the shown results.
+
+Once the choice is accepted, it is registered as a **Nucleotide/Aminoacid query** panel, that memorizes the information of the search (explain an exampleXXXXXX)
+A previously applied search can later be dismissed by pressing the <img src="images/delete_kv.png" width="60"> button.
+
+Alternatively, a user can add multiple search sessions (of the same kind, either amino acid or nucleotide) before pressing <img src="images/APPLY_button.png" width="60">. 
+To add another search query it is necessary to press the 'ADD NEW CONDITION' button, which registers the 
+previous search and provides a new, empty, mask to insert a new search. This is added in 'disjunction' 
+(i.e., _alternative_) to the previous one.
+
+![aminoacid_query_combination](images/aminoacid_query_combination.png "aminoacid_query_combination")
+
+Note that, when APPLY is pressed, in one **Nucleotide/Aminoacid query** panel) multiple selected variants 
+are intended as _alternative_.
+
+Once the result is saved (as described in the '**Aminoacid query**' or '**Nucleotide query**'), the user can open a new
+search session by pressing again 'ADD CONDITION ON AMINO ACIDS' or 'ADD CONDITION ON NUCLEOTIDES'.
+At this point,  variants selected in different search sessions, are intended as _coexisting_ conditions in the resulting item set.
+Note that amino acid variant searches and nucleotide variant searches can only be combined in different search sessions.
+
+![aminoacid_nucleotide_combination](images/aminoacid_nucleotide_combination.png "aminoacid_nucleotide_combination")
 
 In the shown example, the user is choosing all items that have:
 
-[Aminoacid_change: (gene_name = 'E', sequence_original = 'A', sequence_alternative = 'G') 
+(
+
+Amino acid query: (gene_name = 'E', sequence_original = 'A', sequence_alternative = 'G') 
+
 **OR**
-Aminoacid_change: (gene_name = 'E', sequence_original = 'A', sequence_alternative = 'H')]
+
+Amino acid query: (gene_name = 'E', sequence_original = 'A', sequence_alternative = 'H')
+
+)
+
 **AND**
-[Nucleotide_change: (gene_name = 'E', sequence_original = 'C', sequence_alternative = 'T')]
+
+Nucleotide query: (gene_name = 'E', sequence_original = 'C', sequence_alternative = 'T')
 
