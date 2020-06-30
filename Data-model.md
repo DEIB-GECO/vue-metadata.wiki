@@ -17,12 +17,8 @@ and variants which are extracted by performing data analysis
 for the specific species, amino acid variants corresponding to triplets of 
 nucleotides).
 
-<p align="center">
-<img src="images/vcm.png" width="250">
-</p>
+![vcm](images/vcm.png "vcm")
 
 The data model has been translated into a relational database schema, with 9 tables.
 
-<p align="center">
-<img src="images/logical_schema.png" width="250">
-</p>
+![logical_schema](images/logical_schema.png "logical_schema")

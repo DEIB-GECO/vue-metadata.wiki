@@ -1,6 +1,6 @@
 * [Home](./)
 * [Data model](./Data-model)
-* [Top menu bar](./Top-menu-bar)
+* [Top bar](./Top-bar)
 * [Metadata search](./Metadata-search)
 * [Variant search](./Variant-search)
 * [Results visualization](./Results-visualization)

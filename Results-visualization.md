@@ -9,11 +9,10 @@ In the [Variant search](Variant-search) section, to trigger changes in the submi
 
 At the bottom of the page we provide a results section, i.e., a table that describes the sequences resulting from the selections of the user.
 
-### RESULT ITEMS
 As an example, using the query
 `is_complete: ['false'], gc_percentage: {min_val: 35, max_val: null, is_null: false}, region: [' connecticut', ' new york']`, the obtained result is:
 
-![result_table_new](images/result_table_new2.png "result_table_new")
+![result_table](images/result_table.png "result_table")
 
 The count of visible items (in the example, XXX) is shown in the bottom right corner of the page 
 (also visible when the page is scrolled up). 
@@ -66,7 +65,10 @@ For each item, when available, we provide the following fields:
 
 Some fields are not available by default, but are selectable through the <img src="images/SORT_FIELD_button.png" width="60"> button
 
-Note that the fields can be used to order the rows of the table. This can be enforced by clicking on the desired column name where an arrow, indicating the ascending (up) or descending (down) order appears by hovering. For example the ascending order by Source ID corresponds to <img src="images/field_order_pointer.png" width="100">.
+Note that the fields can be used to order the rows of the table. 
+This can be enforced by clicking on the desired column name where an arrow, indicating the ascending (up) 
+or descending (down) order appears by hovering. For example the ascending order by Source ID 
+corresponds to <img src="images/ascending_order.png" width="100">.
 
 We show an excerpt of the first lines 
 ![results_replicate_counts](images/results_replicate_counts.png "results_replicate_counts")

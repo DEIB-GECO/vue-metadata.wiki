@@ -27,8 +27,12 @@ The interface allows to choose multiple values in one attribute drop-down list a
 are considered as _conditions that should coexist_ in the resulting items.
 
 In the following example, the user is choosing all sequences that are from either 
-"Connecticut" **or** "New York", **and** that have "GC% > 35" 
-**and** are partial (non-complete).
+
+"Connecticut" **OR** "New York"
+
+**AND** that have "GC% > 35" 
+
+**AND** are partial (non-complete).
 
 
 ![metadata-search-example](images/metadata-search-example.png "metadata-search-example")
