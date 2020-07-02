@@ -24,8 +24,8 @@ In both scenarios, the user is provided with a series of drop-down menus to refi
 
 #### Query composition
 
-When the user selects a 'ADD CONDITION ON AMINO ACIDS' or 'ADD CONDITION ON NUCLEOTIDES' a dedicated mask is opened, 
-with a series of dropdown menus for filters selection.
+When the user selects <img src="images/ADD_COND_AA_button.png" width="240"> or <img src="images/ADD_COND_NUC_button.png" width="240">
+a dedicated mask is opened, with a series of dropdown menus for filters selection (click on the <img src="images/INFO_button.png" width="30"> to read the filter definition).
 
 Each search session can be submitted by pressing <img src="images/APPLY_button.png" width="60">.
 In case the choice needs to be reset, the user can press <img src="images/CANCEL_button.png" width="60">.
