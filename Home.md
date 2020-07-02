@@ -10,6 +10,11 @@ We are driven by the [Viral Conceptual Model (VCM)](https://www.biorxiv.org/cont
 ### What is the schema of our database?
 The schema is general and applies to any virus. The sequence of the virus is the central information; sequences are analyzed from a biological perspective describing the virus species and the host environment, a technological perspective describing the sequencing technology, an organizational perspective describing the project which was responsible for producing the sequence, and an analytical perspective describing properties of the sequence, such as known annotations and variants. Annotations include known genes, coding and untranslated regions, and so on. Variants are extracted by performing data analysis and include both nucleotide variants - with respect to the reference sequence for the specific species - with their impact, and amino acid variants related to the genes.
 
+![logical_schema](images/logical_schema.png "logical_schema")
+
+The schema was driven by the conceptual model previously proposed and shown below.
+![vcm](images/vcm.png "vcm")
+
 ### Which data do we provide? 
 Currently, ViruSurf includes sequences from GenBank of SARS-CoV2 and also some SARS-CoV sequences; the pipeline is completed and virus species will be progressively added next. For what concerns SARS-CoV2, we also include sequences from COG-UK. GenBank and COG-UK data are made publicly available and can be freely downloaded and re-distributed. Special arrangements have been agreed with GISAID, resulting in a GISAID-enabled version of ViruSurf, at http://gmql.eu/virusurf_gisaid/. Due to constraints imposed by GISAID, the database exposed in this version lacks the original sequences, certain metadata and nucleotide variants; moreover, GISAID requires their dataset not to be merged with other datasets. Hence, the two versions of ViruSurf should be used separately, and a certain amount of integration effort must be carried out by the user.
 
