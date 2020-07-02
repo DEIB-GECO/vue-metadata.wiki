@@ -5,7 +5,7 @@ In the [Metadata search](Metadata-search) section, to trigger changes in the sub
 In other words, the results table is updated whenever the user either adds or removes a value by clicking on a 
 drop-down menu element or types/deletes text directly in the text field).
 
-In the [Variant search](Variant-search) section, to trigger changes in the submitted query, the user needs to press "ADD NEW CONDITION" or "APPLY" <img src="images/APPLY_button.png" width="60">, which consequently registers the choice.
+In the [Variant search](Variant-search) section, to trigger changes in the submitted query, the user needs to press <img src="images/ADD_NEW_COND_button.png" width="60">, which consequently registers the choice.
 
 At the bottom of the page we provide a results section, i.e., a table that describes the sequences resulting from the selections of the user.
 
