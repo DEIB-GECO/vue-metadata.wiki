@@ -19,7 +19,6 @@ In both scenarios, the user is provided with a series of drop-down menus to refi
 
 ![nucleotide-query](images/nucleotide_query.png "nucleotide-query")
 
-
 #### Query composition
 
 When the user selects <img src="images/ADD_COND_AA_button.png" width="240"> or <img src="images/ADD_COND_NUC_button.png" width="240">
