@@ -11,7 +11,7 @@ It is organized in four parts:
 * **Technology**:  includes the technological process and features analyzed in the experiment.
 * **Organization**: contains information on the organizations/projects which are behind the production of each experiment.
 
-For each part, multiple attributes are included, making available several values that can be selected through drop-down menus.
+For each part, multiple attributes are included (click on the <img src="images/INFO_button.png" width="20"> to read each attribute definition), making available several values that can be selected through drop-down menus.
 At the side of each possible value we report the number of items available in the repository with such value.
 
 The user can compose desired queries by combining values from all the drop-down menus. 
