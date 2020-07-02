@@ -17,21 +17,17 @@ of May 8th. The interface can be used to filter only sequences that were collect
 
 ![example_cog](images/example_cog.png "example_cog")
 
-### Example 4 - Tang et al. Two major types (S and L) of SARS-CoV2
+### Example 4 - Tang et al. 
+
+#### S type (opposed to L type) of SARS-CoV2
 [(Tang et al., 2020)](https://academic.oup.com/nsr/article/7/6/1012/5775463) claim that there are two clearly 
 definable _major types_ (S and L) of SARS-CoV2 in this outbreak, 
 that can be differentiated by transmission rates.
 The S and L types can be clearly distinguished by just two tightly linked variants 
-at positions 8782 (within the ORF1ab gene from T to C) and 28144 (within ORF8 gene from C to T, resulting into a change 
-from Serine to Leucine at the 84 position of the ORF8 protein). 
-[(MacLean et al., 2020)](https://academic.oup.com/ve/article/6/1/veaa034/5827470) later discredited the claims 
-made in [(Tang et al., 2020)](https://academic.oup.com/nsr/article/7/6/1012/5775463) 
-stating the difficulty in demonstrating the existence or nature of a functional effect of a viral mutation. 
-ViruSurf can be used to perform arbitrary queries that can help
-to quickly retrieve data to reproduce these studies, 
-correlate them to other variants 
-or to the outbreak of COVID-19 in specific countries.
-Here we propose two queries:
+at positions 8782 (within the ORF1ab gene from T to C) and 28144 (within ORF8 gene from C to T, resulting into a change from Serine to Leucine at the 84 position of the ORF8 protein). 
+[(MacLean et al., 2020)](https://academic.oup.com/ve/article/6/1/veaa034/5827470) later discredited the claims made in [(Tang et al., 2020)](https://academic.oup.com/nsr/article/7/6/1012/5775463)
+stating the difficulty in demonstrating the existence or nature of a functional effect of a viral mutation.
+ViruSurf can be used to perform a query to isolate the "S" type, based on the amino acid change in position 86 of gene ORF8.
 
 `gene_name: ["orf8"], sequence_aa_original: ["l"], sequence_aa_alternative: ["s"], aa_position: {"min_val":84,"max_val":84}`
 
