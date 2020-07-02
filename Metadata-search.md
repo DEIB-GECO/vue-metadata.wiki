@@ -2,8 +2,7 @@ The **Metadata search** section serves as a primary tool for querying the reposi
 It is based on the choice of a restricted number of attributes which are considered relevant for many genomic sources and are present in most of them.
 The available attributes and their organization are explained in the [Viral Conceptual Model (VCM)](https://www.biorxiv.org/content/10.1101/2020.04.29.067637v3) paper, which introduces the conceptualization of our integration effort.
 
-The field **Selected query** is dynamically compiled to show in a single point which values have 
-been selected in the table below. 
+The field **Metadata search** is dynamically compiled to show in a single point which values have been selected in the table below. 
 
 The search can be defined in a table which contains general characteristics or properties of genomic region data files.
 It is organized in four parts:
@@ -34,9 +33,7 @@ In the following example, the user is choosing all sequences that are from eithe
 
 **AND** are partial (non-complete).
 
-
 ![metadata-search-example](images/metadata-search-example.png "metadata-search-example")
-
 
 Note that some fields are numerical (age, length, GC% and N%) and thus we provide the possibility to specify a minimum and a maximum value as a range. 
 In addition, the user can check/uncheck the N/D flag, meaning that the sequences that do not have/do have (respectively) 
