@@ -2,7 +2,7 @@ Please be aware that the data repository and interface are undergoing continuous
 We apologize in advance for such misalignments, which in any case should not compromise the clarity of the explanation.
 
 ### Example 1 - Complete sequences from GenBank
-Select sequences from GenBank database that are complete. These are currently 5478.
+Select sequences from GenBank database that are complete. These are currently 5489.
 
 ![example_complete](images/example_complete.png "example_complete")
 
