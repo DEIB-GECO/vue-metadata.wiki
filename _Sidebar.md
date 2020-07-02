@@ -1,5 +1,4 @@
 * [Home](./)
-* [Data model](./Data-model)
 * [Top bar](./Top-bar)
 * [Metadata search](./Metadata-search)
 * [Variant search](./Variant-search)
