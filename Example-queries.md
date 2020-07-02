@@ -31,16 +31,14 @@ ViruSurf can be used to perform a query to isolate the "S" type, based on the am
 
 `gene_name: ["orf8"], sequence_aa_original: ["l"], sequence_aa_alternative: ["s"], aa_position: {"min_val":84,"max_val":84}`
 
-The second query finds sequences that have the genotype Y (C or T) at both positions 8782 and 28144, differing
-from the general trend of having either C or T. 
+#### Heteroplasmy of SARS-CoV-2 viruses in SARS-CoV2 patients
 
-`"sequence_original": ["c","t"], "sequence_alternative": ["y"], "var_position": {"min_val": 8782, "max_val": 8782}
+[(Tang et al., 2020)](https://academic.oup.com/nsr/article/7/6/1012/5775463) also suggests that patients that have the genotype Y (C or T) at both positions 8782 and 28144 (differing from the general trend of having respectively C and T) 
+could have been infected with viruses from multiple strains of different types.
+
+`"sequence_original": ["c"], "sequence_alternative": ["y"], "var_position": {"min_val": 8782, "max_val": 8782}
 AND
-"sequence_original": ["c","t"], "sequence_alternative": ["y"], "var_position": {"min_val": 8782, "max_val": 28144}`
-
-[(Tang et al., 2020)](https://academic.oup.com/nsr/article/7/6/1012/5775463) suggests that patients with such mutations 
-could have been infected with viruses from multiple strains (specifically, of different types).
-
+"sequence_original": ["t"], "sequence_alternative": ["y"], "var_position": {"min_val": 8782, "max_val": 28144}`
 
 ### Example 5 - Gudbjartsson et al. Icelandic A3 clade of SARS-CoV2
 [Appendix](https://www.nejm.org/doi/suppl/10.1056/NEJMoa2006100/suppl_file/nejmoa2006100_appendix.pdf)
