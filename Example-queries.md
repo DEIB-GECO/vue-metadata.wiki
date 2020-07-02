@@ -4,7 +4,7 @@ We apologize in advance for such misalignments, which in any case should not com
 ### Example 1 - Complete sequences from GenBank
 Select sequences from GenBank database that are complete. These are currently 5489.
 
-![example_complete](images/example_complete.png "example_complete")
+![example_complete](images/example_complete2.png "example_complete")
 
 ### Example 2 - Sequences from Illumina with 100X coverage
 Select sequences that have been produced using the high quality Illumina technology with 100X coverage. These are currently 92.
