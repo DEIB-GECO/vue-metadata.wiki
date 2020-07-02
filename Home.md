@@ -14,8 +14,7 @@ The schema is general and applies to any virus. The sequence of the virus is the
 <img src="images/logical_schema.png" width="750">
 </p>
 
-
-The schema was driven by the conceptual model previously proposed and shown below.
+The schema was driven by the conceptual model shown below, which is an abstract representation, including entities with their properties and the interlinking relationships.
 
 <p align="center">
 <img src="images/vcm.png" width="550">
