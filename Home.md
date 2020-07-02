@@ -11,14 +11,14 @@ We are driven by the [Viral Conceptual Model (VCM)](https://www.biorxiv.org/cont
 The schema is general and applies to any virus. The sequence of the virus is the central information; sequences are analyzed from a biological perspective describing the virus species and the host environment, a technological perspective describing the sequencing technology, an organizational perspective describing the project which was responsible for producing the sequence, and an analytical perspective describing properties of the sequence, such as known annotations and variants. Annotations include known genes, coding and untranslated regions, and so on. Variants are extracted by performing data analysis and include both nucleotide variants - with respect to the reference sequence for the specific species - with their impact, and amino acid variants related to the genes.
 
 <p align="center">
-<img src="images/logical_schema.png" width="450">
+<img src="images/logical_schema.png" width="750">
 </p>
 
 
 The schema was driven by the conceptual model previously proposed and shown below.
 
 <p align="center">
-<img src="images/vcm.png" width="450">
+<img src="images/vcm.png" width="550">
 </p>
 
 ### Which data do we provide? 
