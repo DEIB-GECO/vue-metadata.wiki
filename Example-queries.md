@@ -31,6 +31,8 @@ ViruSurf can be used to perform a query to isolate the "S" type, based on the am
 
 `gene_name: ["orf8"], sequence_aa_original: ["l"], sequence_aa_alternative: ["s"], aa_position: {"min_val":84,"max_val":84}`
 
+![example_tang_a](images/example_tang_a.png "example_tang_a")
+
 #### Heteroplasmy of SARS-CoV-2 viruses in SARS-CoV2 patients
 
 [(Tang et al., 2020)](https://academic.oup.com/nsr/article/7/6/1012/5775463) also suggests that patients that have the genotype Y (C or T) at both positions 8782 and 28144 (differing from the general trend of having respectively C and T) 
@@ -39,6 +41,8 @@ could have been infected with viruses from multiple strains of different types.
 `"sequence_original": ["c"], "sequence_alternative": ["y"], "var_position": {"min_val": 8782, "max_val": 8782}
 AND
 "sequence_original": ["t"], "sequence_alternative": ["y"], "var_position": {"min_val": 8782, "max_val": 28144}`
+
+![example_tang_b](images/example_tang_b.png "example_tang_b")
 
 ### Example 5 - Gudbjartsson et al. Icelandic A3 clade of SARS-CoV2
 [Appendix](https://www.nejm.org/doi/suppl/10.1056/NEJMoa2006100/suppl_file/nejmoa2006100_appendix.pdf)
@@ -52,6 +56,7 @@ The proposed study was performed on residents of Iceland.
 However, ViruSurf supports all the information required to replicate the definition of SARS-CoV2 clades proposed in the study
 on public sequences from GenBank.
 
+![example_gubjar](images/example_gubjar.png "example_gubjar")
 
 ### Example 6 - Zhang et al. D614G mutation in the SARS-CoV-2 spike protein before/after March
 Researchers at Scripps Research, Florida, found that the mutation, known as D614G 
@@ -103,6 +108,7 @@ increased its frequency within 2 weeks.
 We replicated the search with Virusurf and found that within 1/22/2020 already 7 sequences (now available from GenBank)
 where collected with such mutation.
 
+![example_chaw](images/example_chaw.png "example_chaw")
 
 ### Example 8 - Pachetti et al. P4715L mutation in the RdRp
 [(Pachetti et al., 2020)](https://translational-medicine.biomedcentral.com/articles/10.1186/s12967-020-02344-6)
