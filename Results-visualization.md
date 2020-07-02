@@ -63,13 +63,14 @@ For each sequence, the complete set of provided fields (when available) follows:
 - Sequence: Full nucleotide sequence of virus
 
 Note that the fields can be used to order the rows of the table. 
-This can be enforced by clicking on the desired column name where an arrow, indicating the ascending (up) 
-or descending (down) order appears by hovering. For example the ascending order by Source ID 
+This can be enforced by clicking on the desired column name where an arrow, 
+indicating the ascending (up) 
+or descending (down) order appears by hovering. 
+For example the ascending order by Source ID 
 corresponds to the following
 
-![ascending_order](images/ascending_order.png "ascending_order")
-
-We show an excerpt of the first lines 
-![results_replicate_counts](images/results_replicate_counts.png "results_replicate_counts")
+<p align="center">
+<img src="images/ascending_order.png" width="550">
+</p>
 
 The <img src="images/DOWNLOAD_TABLE_button.png" width="100"> button can be used to download in .csv format the entire results table corresponding to the performed query.
