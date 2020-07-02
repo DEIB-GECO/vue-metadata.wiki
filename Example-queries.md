@@ -45,13 +45,14 @@ AND
 ![example_tang_b](images/example_tang_b.png "example_tang_b")
 
 ### Example 5 - Gudbjartsson et al. Icelandic A3 clade of SARS-CoV2
-[Appendix](https://www.nejm.org/doi/suppl/10.1056/NEJMoa2006100/suppl_file/nejmoa2006100_appendix.pdf)
+
 To support SARS-CoV2 vaccine design efforts, it is useful to track antigenic diversity. 
 Typically, pathogen genetic diversity is categorized into distinct _clades_ 
 (i.e., a monophyletic group on a phylogenetic tree). 
 In [(Gudbjartsson et al., 2020)](https://www.nejm.org/doi/full/10.1056/NEJMoa2006100), 
 specific sequence variants are used to define clades/haplogroups 
-(e.g., the  “A3 group” is characterized by the 11083 and 29742 nucleotides, originally G mutated to T, by the 1397 nucleotide G mutated to A, and by the 28688, from T to C). 
+(e.g., the “A3 group” is characterized by the 11083 and 29742 nucleotides, originally G mutated to T, by the 1397 nucleotide G mutated to A, and by the 28688, from T to C). Specific definition of all groups is given in Table S3 in the paper [Appendix](https://www.nejm.org/doi/suppl/10.1056/NEJMoa2006100/suppl_file/nejmoa2006100_appendix.pdf). 
+
 The proposed study was performed on residents of Iceland. 
 However, ViruSurf supports all the information required to replicate the definition of SARS-CoV2 clades proposed in the study
 on public sequences from GenBank.
