@@ -70,7 +70,7 @@ For example the ascending order by Source ID
 corresponds to the following
 
 <p align="center">
-<img src="images/ascending_order.png" width="550">
+<img src="images/ascending_order.png" width="350">
 </p>
 
 The <img src="images/DOWNLOAD_TABLE_button.png" width="100"> button can be used to download in .csv format the entire results table corresponding to the performed query.
