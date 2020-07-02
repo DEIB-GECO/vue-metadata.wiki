@@ -61,5 +61,5 @@ Amino acid query: (gene_name = 'E', sequence_original = 'A', sequence_alternativ
 Amino acid query: (gene_name = 'E', sequence_original = 'A', sequence_alternative = 'H')
 )
 **AND**
-Nucleotide query: (gene_name = 'E', sequence_original = 'C', sequence_alternative = 'T')'
+Nucleotide query: (gene_name = 'E', sequence_original = 'C', sequence_alternative = 'T')`
 
