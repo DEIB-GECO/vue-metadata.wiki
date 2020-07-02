@@ -27,7 +27,7 @@ a dedicated mask is opened, with a series of dropdown menus for filters selectio
 Each search session can be submitted by pressing <img src="images/APPLY_button.png" width="60">.
 In case the choice needs to be reset, the user can press <img src="images/CANCEL_button.png" width="60">.
 
-Note that, when a key value search is running with a specific string, until either the 
+Note that, when a variant search is running with a specific string, until either the 
 <img src="images/APPLY_button.png" width="60"> or the <img src="images/CANCEL_button.png" width="60"> 
 button is clicked, all other search options are disabled (specifically the upper 
 [Metadata search](Metadata-search) part). This is necessary to prevent inconsistencies in the shown results.
