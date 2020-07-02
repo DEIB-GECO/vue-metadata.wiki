@@ -101,23 +101,19 @@ out of the total sequences of the same period that are 3204, selected as below:
 In total sequences with the mutations are 76% of the total.
 
 ### Example 7 - Chaw et al. G251V in ORF3
-In addition to L84S, a G-T transversion at 26144 which caused an amino acid change in orf3 protein (G251V) is
+In addition to L84S, a G-T transversion at 26144 that causes an amino acid change in orf3 protein (G251V) is
 also being investigated (see [(Chaw et al., 2020)](https://jbiomedsci.biomedcentral.com/articles/10.1186/s12929-020-00665-8))
-251 V was first seen on 1/22/2020 and gradually increased its frequency. 
-The paper claims that this mutation showed up on 1/22/2020 and rapidly
+The paper claims that 251 V was first seen on 1/22/2020 and rapidly
 increased its frequency within 2 weeks.
-We replicated the search with Virusurf and found that within 1/22/2020 already 7 sequences (now available from GenBank)
+We replicated the search with Virusurf and found that before 1/22/2020 already 6 sequences (now available from GenBank)
 where collected with such mutation.
 
 ![example_chaw](images/example_chaw.png "example_chaw")
 
 ### Example 8 - Pachetti et al. P4715L mutation in the RdRp
-[(Pachetti et al., 2020)](https://translational-medicine.biomedcentral.com/articles/10.1186/s12967-020-02344-6)
-reports about a mutation located in gene N at position 28881nt, which is related to a double codon mutation,
-inducing the substitution of two amino acids, namely 28881 (R to K) and (G to R).
-We reproduce this on Virusurf 
-by first looking for sequences that have two alternative amino acid changes in gene N (16 sequences found)
-and then filtering only the sequences that have a nucleotide variation specifically in 28881 position. 
+[(Pachetti et al., 2020)](https://translational-medicine.biomedcentral.com/articles/10.1186/s12967-020-02344-6) report about a mutation located in SARS-CoV2 gene N at position 28881, which is related to a double codon mutation, inducing the substitution of two amino acids, namely 28881 (R to K) and (G to R). 
+
+We reproduce this on ViruSurf by first looking for sequences that have two alternative amino acid changes in gene N (16 sequences found) and then filtering only the sequences that have a nucleotide variation specifically at position 28881.
 
 ![example_pacchetti](images/example_pacchetti.png "example_pacchetti")
 
