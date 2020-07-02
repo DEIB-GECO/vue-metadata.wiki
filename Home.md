@@ -26,7 +26,10 @@ Currently, ViruSurf includes sequences from GenBank of SARS-CoV2 and also some S
 ### How does the interface work?
 The search server interface is composed by 4 sections, described in the following picture:
 
-![screencapture_frames](images/screencapture_frames.png "screencapture_frames")
+<p align="center">
+<img src="images/screencapture_frames.png" width="600">
+</p>
+
 
 The interface is composed of 4 sections: 
 1. [Top bar](Top-bar): a menu bar to access the different services, documentation and query utilities; 
