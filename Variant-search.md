@@ -32,23 +32,21 @@ Note that, when a variant search is running with a specific string, until either
 button is clicked, all other search options are disabled (specifically the upper 
 [Metadata search](Metadata-search) part). This is necessary to prevent inconsistencies in the shown results.
 
-Once the choice is accepted, it is registered as a **Nucleotide/Aminoacid query** panel, that memorizes the information of the search 
+Once the choice is accepted, it is registered as a **Nucleotide/Aminoacid query** panel, which memorizes the information of the search. 
 A previously applied search can later be dismissed by pressing the <img src="images/REMOVE_CONDITION_button.png" width="120"> button.
 
-Alternatively, a user can add multiple search sessions (of the same kind, either amino acid or nucleotide) before pressing <img src="images/APPLY_button.png" width="60">. 
+A user can also add multiple search sessions (of the same kind, either amino acid or nucleotide) before pressing <img src="images/APPLY_button.png" width="60">.
 To add another search query it is necessary to press  <img src="images/ADD_NEW_COND_button.png" width="120">, which registers the 
-previous search and provides a new, empty, mask to insert a new search. This is added in 'disjunction' 
-(i.e., _alternative_) to the previous one.
+previous search and provides a new empty mask to insert a new search. This is added in 'disjunction' (i.e., _alternative_) to the previous one.
 
 ![aminoacid_query_combination](images/aminoacid_query_combination.png "aminoacid_query_combination")
 
-Note that, when APPLY is pressed, in one **Nucleotide/Aminoacid query** panel) multiple selected variants 
-are intended as _alternative_.
+Note that, when <img src="images/APPLY_button.png" width="60"> is pressed, the multiple variants selected in one **Nucleotide/Aminoacid query** panel are intended as _alternative_.
 
 Once the result is saved (as described in the '**Aminoacid query**' or '**Nucleotide query**'), the user can open a new
-search session by pressing again  <img src="images/ADD_COND_AA_button.png" width="240"> or  <img src="images/ADD_COND_NUC_button.png" width="240">.
-At this point,  variants selected in different search sessions, are intended as _coexisting_ conditions in the resulting item set.
-Note that amino acid variant searches and nucleotide variant searches can only be combined in different search sessions.
+search session by pressing again <img src="images/ADD_COND_AA_button.png" width="240"> or  <img src="images/ADD_COND_NUC_button.png" width="240">.
+At this point, variants selected in different search sessions, are instead intended as _coexisting_ conditions in the resulting item set.
+Note that amino acid variant searches and nucleotide variant searches can only be combined in different search sessions (therefore combined in disjunction).
 
 ![aminoacid_nucleotide_combination](images/aminoacid_nucleotide_combination.png "aminoacid_nucleotide_combination")
 
