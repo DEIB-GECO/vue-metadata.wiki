@@ -4,48 +4,37 @@ Welcome to the Wiki Page of our project!
 ### Which need are we addressing?
 The pandemic outbreak of the coronavirus disease COVID-19, caused by the virus species SARS-CoV2, has created unprecedented attention towards the genetic mechanisms of viruses. The sudden outbreak has also shown that the research community is generally unprepared to face pandemic crises in a number of aspects, including well-organized databases and search systems. We respond to such urgent need by means of a novel repository and search system collecting virus sequences and their properties, so as to facilitate current and future research studies.
 
-### What is ViruSurf content?
-We are driven by the Viral Conceptual Model (VCM) [**ViruSurf**](https://www.biorxiv.org/content/10.1101/2020.04.29.067637v3) (submitted, [ER Conference 2020](https://er2020.big.tuwien.ac.at/)), which was developed by interviewing a variety of experts of the various aspects of virus research (including clinicians,  epidemiological experts, drug and vaccine developers). The conceptual model is general and applies to any virus. In the conceptual model, the sequence of the virus is the central information; sequences are analyzed from a biological perspective describing the virus species and the host environment, a technological perspective describing the sequencing technology, an organizational perspective describing the project which was responsible for producing the sequence and an analytical perspective describing properties of the sequence, such as known annotations (known genes, coding and untranslated regions...) and variants which are extracted by performing data analysis (both nucleotide variants with respect to the reference sequence for the specific species, amino acid variants corresponding to triplets of nucleotides).
-
 ### What is our background?
-We work within the [GeCo](http://www.bioinformatics.deib.polimi.it/geco/?home) (Data Driven Genomic Computing) group to improve genomic data interoperability. We have previously proposed another conceptual model focused on human genomics ([ER Conference 2017](https://doi.org/10.1007/978-3-319-69904-2_26)). We next developed and implemented a pipeline for genomic data integration ([IEEE-ACM TCBB 2020](https://ieeexplore.ieee.org/document/9104916)) and built a database for genomic sequences, searchable through the [GenoSurf Web Interface](http://gmql.eu/genosurf/) ([Database 2019](https://doi.org/10.1093/database/baz132)). While we have been mostly concerned with human genomics data in the past, we recently became very curious about viral genomics! Thanks to such previous knowledge in human genomics, we have been able to rapidly design VCM and then to deploy ViruSurf.
+We are driven by the [Viral Conceptual Model (VCM)](https://www.biorxiv.org/content/10.1101/2020.04.29.067637v3) (submitted, ER Conference 2020), which was developed by interviewing a variety of experts of the various aspects of virus research (including clinicians,  epidemiological experts, drug and vaccine developers). We have previously proposed another [conceptual model focused on human genomics](https://doi.org/10.1007/978-3-319-69904-2_26) (ER Conference 2017). We next developed and implemented a [pipeline for genomic data integration](https://ieeexplore.ieee.org/document/9104916) (IEEE-ACM TCBB 2020) and built a database for genomic sequences, searchable through the [GenoSurf Web Interface](https://doi.org/10.1093/database/baz132) (Database 2019) [http://gmql.eu/genosurf/](http://gmql.eu/genosurf/). Thanks to such previous knowledge in human genomics, we have been able to rapidly design VCM and then deploy ViruSurf.
+
+### What is the schema of our database?
+The schema is general and applies to any virus. The sequence of the virus is the central information; sequences are analyzed from a biological perspective describing the virus species and the host environment, a technological perspective describing the sequencing technology, an organizational perspective describing the project which was responsible for producing the sequence, and an analytical perspective describing properties of the sequence, such as known annotations and variants. Annotations include known genes, coding and untranslated regions, and so on. Variants are extracted by performing data analysis and include both nucleotide variants - with respect to the reference sequence for the specific species - with their impact, and amino acid variants related to the genes.
 
 ### Which data do we provide? 
-Currently, ViruSurf includes sequences of five important virus species (in addition to SARS-CoV1, also SARS-CoV2, Ebola, MERS and Dengue), that have been selected as they represent immediate threats to mankind; the pipeline is completed and virus species will be progressively added next. All these data are made available publicly by various resources, from which they can be downloaded and re-distributed. For what concerns SARS-CoV2 sequences, special arrangements have been agreed with GISAIDs, resulting in a GISAID-enabled version of ViruSurf. We also started a discussion with COG-UK in order to include their sequences.
+Currently, ViruSurf includes sequences from GenBank of SARS-CoV2 and also some SARS-CoV sequences; the pipeline is completed and virus species will be progressively added next. For what concerns SARS-CoV2, we also include sequences from COG-UK. GenBank and COG-UK data are made publicly available and can be freely downloaded and re-distributed. Special arrangements have been agreed with GISAID, resulting in a GISAID-enabled version of ViruSurf, at http://gmql.eu/virusurf_gisaid/. Due to constraints imposed by GISAID, the database exposed in this version lacks the original sequences, certain metadata and nucleotide variants; moreover, GISAID requires their dataset not to be merged with other datasets. Hence, the two versions of ViruSurf should be used separately, and a certain amount of integration effort must be carried out by the user.
 
 ### How does the interface work?
-The search server interface is composed by modules, described in the following picture:
+The search server interface is composed by 4 sections, described in the following picture:
 
 ![screencapture_frames](images/screencapture_frames.png "screencapture_frames")
 
 The interface is composed of 4 sections: 
-1. [Top bar](Top-bar): a menu bar to navigate the different services and their documentation and intuitive query utilities; 
-1. [Metadata search](Metadata-search): the search interface over the core database attributes regarding Sequence, Virus, HostSample, SequencingProject and ExperimentType; 
-1. [Variant search](Variant-search): the search interface over AminoacidVariant or NucleotideVariant information (and their impact);
-1. [Results visualization](Results-visualization): a result visualization section, showing the resulting sequences.
+1. [Top bar](Top-bar): a menu bar to access the different services, documentation and query utilities; 
+1. [Metadata search](Metadata-search): the search interface over the metadata attributes; 
+1. [Variant search](Variant-search): the search interface over annotations and nucleotide/amino acid variant information;
+1. [Results visualization](Results-visualization): a result visualization section, showing a flexible table with the resulting sequences, described by their metadata.
 
-The interface enables an interplay between search performed with [Metadata search](Metadata-search) and [Variant search](Variant-search) parts, thereby allowing to build complex queries given as the logical conjunction of a sequence of filters set in [Data search](Data-search) and choice boxes defined in [Variant search](Variant-search); the conjunction is of arbitrary length. Results are updated at each step to reflect the additional search conditions, and the counts are dynamically displayed to help users in assessing if query results match their intents.
+Results produced by the search interface (2) are updated at each step to reflect the additional search conditions, and the counts are dynamically displayed to help users in assessing if query results match their intents. The interface enables an interplay between search performed within parts (2) and (3), thereby allowing to build complex queries given as the logical conjunction - of arbitrary length - of filters set in (2) and in (3). The menu bar includes a link to the GISAID-specific ViruSurf search engine. A Wiki-page supports the user by documenting the aspects of search queries; on the top right of the interface we provide various predefined queries.
 
 ### What is our novelty?
-By means of complex queries over our conceptual model it is possible to support virus research; this is not currently supported by any existing system focused on virus research, which typically offer very nice visual interfaces but limited search capabilities. We cite two examples from https://www.biorxiv.org/content/10.1101/2020.04.29.067637v3:
-Tang et al. (https://academic.oup.com/nsr/article/7/6/1012/5775463) claim that there are two clearly definable “major types” (S and L) of SARS-CoV2 in this outbreak, that can be differentiated by transmission rates. The S and L types can be clearly distinguished by just two tightly linked variants at positions 8,782 (within the ORF1ab gene from C to T) and 28,144 (within ORF8 gene from T to C). Arbitrary queries can correlate them to other variants or to the outbreak of COVID-19 in specific countries.
-To support SARS-CoV2 vaccine design efforts, it is useful to track antigenic diversity. Typically, pathogen genetic diversity is categorized into distinct Clades (i.e., a monophyletic group on a phylogenetic tree). 
-In Gudbjartsson et al. (https://www.nejm.org/doi/full/10.1056/NEJMoa2006100), specific sequence variants are used to define clades/haplogroups (e.g., the  “A group” is characterized by the 20,229 and 13,064 nucleotides, originally C mutated to T, by the 18,483 nucleotide T mutated to C, and by the 8,017, from A to G). VCM supports all the information required to replicate the definition of SARS-CoV2 clades proposed in the study.
+By means of complex search queries over our database it is possible to help virus research, according to the requirements provided by several domain experts (see the 'Acknowledgements' page); this is not currently supported by existing systems, which typically offer very nice visual interfaces reporting results of data analysis but limited search capabilities. 
+See [Example-queries](Example queries) page to see both simple examples and more advanced examples inspired by recent research works.
 
 
 ### Additional Information
-
-Search results can be exploited using the procedures described in the [Use results](Use-results) page.
-
-A number of interesting queries are described in the [Example queries](Example-queries) page and made available in the interface in the drop-down menu "Predefined queries".
-
 If you are interested in our data integration pipeline, which builds the database that feeds ViruSurf, please refer to [ViruSurf Downloader](https://github.com/acanakoglu/virusurf_downloader) project.
 
 Please be aware that the data repository and interface are undergoing continuous improvements and new data ingestion. Therefore the documentation hereby provided may at times provide outdated information, counts or figures. We apologize in advance for such misalignments, which in any case should not compromise the clarity of this introductory guide.
-
-### Video presentation
-
-[XXX](YYY)
 
 ### Website's browser compatibility
 | OS Version | Chrome | Firefox | Microsoft Edge | Safari | Opera |
