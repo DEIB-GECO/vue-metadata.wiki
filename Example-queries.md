@@ -110,5 +110,5 @@ where collected with such mutation.
 We reproduce this on ViruSurf by first looking for sequences that have two alternative amino acid changes in gene N (16 sequences found) 
 and then filtering only the sequences that have a nucleotide variation specifically at position 28881.
 
-![example_pacchetti](images/example_pacchetti.png "example_pacchetti")
+![example_pacchetti](images/example_pachetti.png "example_pacchetti")
 
