@@ -74,3 +74,21 @@ corresponds to the following
 </p>
 
 The <img src="images/DOWNLOAD_TABLE_button.png" width="100"> button can be used to download in .csv format the entire results table corresponding to the performed query.
+The <img src="images/DOWNLOAD_SEQ_button.png" width="100"> button can be used to download in .csv format or FASTA file only the sequences corresponding to the performed query.
+
+It is possible to use a drop-down choice to calculate the specific nucleotide and amino acid sequences corresponding to a protein of the virus.
+
+<p align="center">
+<img src="images/project_protein.png" width="800">
+</p>
+
+The default choice is "FULL" corresponding to a full nucleotide sequence, while the amino acid sequence column is left to N/D (not defined)
+When a protein is chosen, the <img src="images/DOWNLOAD_SEQ_button.png" width="100"> button can be used to download the
+specific sequences (of nucleotides or amino acids) corresponding to the selected protein.
+
+The "Show control" switch button allows to visualize the sequences of the control group, 
+defined by those sequences selected by the Metadata search filters 
+for which there exist some variant and the variant filters are not satisfied. 
+This option, suggested to us by virologists, is the most sensible for describing the effects of variant analysis.
+
+We show cases <img src="images/show_case.png" width="100"> and controls <img src="images/show_control.png" width="100">

@@ -27,7 +27,7 @@ Currently, ViruSurf includes sequences from GenBank of SARS-CoV2 and also some S
 The search server interface is composed by 4 sections, described in the following picture:
 
 <p align="center">
-<img src="images/screencapture_frames.png" width="550">
+<img src="images/screen_example.png" width="550">
 </p>
 
 
@@ -41,7 +41,7 @@ Results produced by the search interface (2) are updated at each step to reflect
 
 ### What is our novelty?
 By means of complex search queries over our database it is possible to help virus research, according to the requirements provided by several domain experts (see the 'Acknowledgements' page); this is not currently supported by existing systems, which typically offer very nice visual interfaces reporting results of data analysis but limited search capabilities. 
-See [Example-queries](Example queries) page to see both simple examples and more advanced examples inspired by recent research works.
+See [Example queries](Example-queries) page to see both simple examples and more advanced examples inspired by recent research works.
 
 
 ### Additional Information
