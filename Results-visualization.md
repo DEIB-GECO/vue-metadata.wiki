@@ -91,4 +91,4 @@ defined by those sequences selected by the Metadata search filters
 for which there exist some variant and the variant filters are not satisfied. 
 This option, suggested to us by virologists, is the most sensible for describing the effects of variant analysis.
 
-We show cases <img src="images/show_case.png" width="100"> and controls <img src="images/show_control.png" width="100">
+We show cases positioning the switch in this way <img src="images/show_case.png" width="200"> and controls, positioning in this other way <img src="images/show_control.png" width="200">.
