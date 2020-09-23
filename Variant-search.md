@@ -56,13 +56,13 @@ In the shown example, the user is choosing all items that have:
 
 `Amino acid query: (gene_name = 'E', sequence_original = 'A', sequence_alternative = 'G') `
 
-`**OR**`
+`OR`
 
 `Amino acid query: (gene_name = 'E', sequence_original = 'A', sequence_alternative = 'H')`
 
 `)`
 
-`**AND**`
+`*AND*`
 
 `Nucleotide query: (gene_name = 'E', sequence_original = 'C', sequence_alternative = 'T')`
 
