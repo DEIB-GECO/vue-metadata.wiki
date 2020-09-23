@@ -79,7 +79,7 @@ The <img src="images/DOWNLOAD_SEQ_button.png" width="100"> button can be used to
 It is possible to use a drop-down choice to calculate the specific nucleotide and amino acid sequences corresponding to a protein of the virus.
 
 <p align="center">
-<img src="images/project_protein.png" width="600">
+<img src="images/project_protein.png" width="450">
 </p>
 
 The default choice is "FULL" corresponding to a full nucleotide sequence, while the amino acid sequence column is left to N/D (not defined)
