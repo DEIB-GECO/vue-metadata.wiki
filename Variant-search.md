@@ -62,7 +62,7 @@ In the shown example, the user is choosing all items that have:
 
 `)`
 
-`*AND*`
+`AND`
 
 `Nucleotide query: (gene_name = 'E', sequence_original = 'C', sequence_alternative = 'T')`
 
