@@ -1,4 +1,4 @@
-[**ViruSurf**](http://http://geco.deib.polimi.it/virusurf/) is an integrated search server for virus sequences and their variants.
+[**ViruSurf**](http://geco.deib.polimi.it/virusurf/) is an integrated search server for virus sequences and their variants.
 Welcome to the Wiki Page of our project!
 
 ### Which need are we addressing?
