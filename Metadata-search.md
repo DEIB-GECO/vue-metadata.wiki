@@ -1,6 +1,6 @@
 The **Metadata search** section serves as a primary tool for querying the repository with ViruSurf.
 It is based on the choice of a restricted number of attributes which are considered relevant for many genomic sources and are present in most of them.
-The available attributes and their organization are explained in the [Viral Conceptual Model (VCM)](https://www.biorxiv.org/content/10.1101/2020.04.29.067637v3) paper, which introduces the conceptualization of our integration effort.
+The available attributes and their organization are explained in the [Viral Conceptual Model (VCM)](https://link.springer.com/chapter/10.1007/978-3-030-62522-1_29) paper, which introduces the conceptualization of our integration effort.
 
 The field **Metadata search** is dynamically compiled to show in a single point which values have been selected in the table below. 
 
